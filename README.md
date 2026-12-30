@@ -10,3 +10,5 @@ Oregon card shows on one calendar, plus the front door to the Oregon Cards & Col
 - `share.png`, `icon.png`: link preview image and site icon
 
 When adding shows past March, or rechecking details, also update the month range and "gathered on" date in the text of `calendar/index.html`.
+
+Visits are counted with Cloudflare Web Analytics (no cookies). The snippet sits just before `</body>` in all three pages; counts are in the Cloudflare dashboard under Web Analytics.
